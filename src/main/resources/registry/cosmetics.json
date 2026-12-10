@@ -1,0 +1,240 @@
+[
+ {
+  "name": "Angel Wings",
+  "type": "wings",
+  "description": "Перья, коснувшиеся света. Для полётов над миром.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Fluffy Wings",
+  "type": "wings",
+  "description": "Мягкие розовые крылья.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Dragon Wings",
+  "type": "wings",
+  "description": "Кожистые крылья дракона.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Demon Wings",
+  "type": "wings",
+  "description": "Тёмные крылья с угольным свечением.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Butterfly Wings",
+  "type": "wings",
+  "description": "Лёгкие узорчатые крылья.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Fairy Wings",
+  "type": "wings",
+  "description": "Полупрозрачные крылышки с искрами.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Phoenix Wings",
+  "type": "wings",
+  "description": "Пламенные крылья с огненным трейлом.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Ice Wings",
+  "type": "wings",
+  "description": "Ледяные крылья с морозной дымкой.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Kaze Cape",
+  "type": "capes",
+  "description": "Фирменный плащ Kaze с ветром.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Sakura Cape",
+  "type": "capes",
+  "description": "Плащ с лепестками сакуры.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Storm Cape",
+  "type": "capes",
+  "description": "Плащ с молниями по краю.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Neon Cape",
+  "type": "capes",
+  "description": "Неоновая полоса, светится в темноте.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Galaxy Cape",
+  "type": "capes",
+  "description": "Звёздное небо на спине.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Fire Cape",
+  "type": "capes",
+  "description": "Живое пламя на плаще.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Void Cape",
+  "type": "capes",
+  "description": "Бездна на спине: чёрный с искрами.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Ghost Cape",
+  "type": "capes",
+  "description": "Полупрозрачный призрачный плащ.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Sunset Cape",
+  "type": "capes",
+  "description": "Градиент заката — как фон нашего меню.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "China Hat",
+  "type": "hats",
+  "description": "Классическая китайская шляпка.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Samurai Hat",
+  "type": "hats",
+  "description": "Шлем самурая с рогами.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Straw Hat",
+  "type": "hats",
+  "description": "Соломенная шляпа путника.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Halo",
+  "type": "hats",
+  "description": "Сияющий нимб над головой.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Horns",
+  "type": "hats",
+  "description": "Демонические рога.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Crown",
+  "type": "hats",
+  "description": "Корона победителя КБ.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Cat Ears",
+  "type": "hats",
+  "description": "Ушки на голове.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Fox Mask",
+  "type": "hats",
+  "description": "Маска кицунэ.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Fox",
+  "type": "pets",
+  "description": "Лисёнок бегает за тобой.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Cat",
+  "type": "pets",
+  "description": "Кот, всегда рядом.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Dragon Hatchling",
+  "type": "pets",
+  "description": "Маленький дракончик на плече.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Panda",
+  "type": "pets",
+  "description": "Панда-телохранитель.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Axolotl",
+  "type": "pets",
+  "description": "Аксолотль, плывущий вокруг.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Orbit: Cyan Storm",
+  "type": "orbits",
+  "description": "Циановые орбиты — цвет фона нашего меню.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Orbit: Sakura Pink",
+  "type": "orbits",
+  "description": "Розовые лепестки по орбите.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Orbit: Sunset",
+  "type": "orbits",
+  "description": "Оранжево-фиолетовый закат по кругу.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ },
+ {
+  "name": "Orbit: Void",
+  "type": "orbits",
+  "description": "Тёмные искры пустоты.",
+  "equipped": false,
+  "color": "#3EE6E6"
+ }
+]

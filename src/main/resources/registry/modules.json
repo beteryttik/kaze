@@ -1,0 +1,513 @@
+[
+ {
+  "name": "FPS",
+  "description": "Счётчик кадров в секунду со спарклайном.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Fake FPS",
+  "description": "Показывает любое число FPS в HUD. ВНИМАНИЕ: на многих серверах считается за обман/чит — риск бана.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "TPS",
+  "description": "TPS сервера из пакетов времени (показывает лаги сервера, не твой ПК).",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "CPS",
+  "description": "Клики в секунду, отдельно ЛКМ/ПКМ.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Coordinates",
+  "description": "XYZ + высота, формат настраивается.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Direction",
+  "description": "Сторона света по взгляду (N/S/E/W).",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Biome",
+  "description": "Название биома под ногами.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Ping",
+  "description": "Твой пинг до сервера.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Server",
+  "description": "Название и адрес текущего сервера.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Time Of Day",
+  "description": "Время дня в мире (ticks), день/ночь.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Combo Counter",
+  "description": "Сколько ударов подряд по цели, сброс по таймеру.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Totem Counter",
+  "description": "Сколько тотемов снесли цели за бой.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Damage Counter",
+  "description": "Урон за последний удар и за бой.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Cooldowns",
+  "description": "Таймеры перезарядки (эндер-пески, щит, зелья).",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Armor Status",
+  "description": "Полоски прочности брони и её durability.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Potion Status",
+  "description": "Активные эффекты зелий с таймерами.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Keystrokes",
+  "description": "Визуализация WASD и кликов.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Better F3",
+  "description": "Свой оформленный оверлей отладки вместо ванильного F3.",
+  "category": "HUD",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Kill Effect: Sakura",
+  "description": "Наша фишка: лепестки сакуры при убийстве цели.",
+  "category": "Combat",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Kill Effect: Lightning",
+  "description": "Молния бьёт в цель при убийстве.",
+  "category": "Combat",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Kill Effect: Ice",
+  "description": "Цель замерзает: ледяные кристаллы и пар.",
+  "category": "Combat",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Kill Effect: Tentacles",
+  "description": "Щупальца поднимаются из-под цели.",
+  "category": "Combat",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Kill Effect: Void",
+  "description": "Цель растворяется в чёрной дыре.",
+  "category": "Combat",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Kill Effect: Fire",
+  "description": "Огненный взрыв и столб пламени.",
+  "category": "Combat",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Hit Particles",
+  "description": "Частицы при попадании по цели.",
+  "category": "Combat",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Hit Sound",
+  "description": "Звук при попадании, настраиваемый.",
+  "category": "Combat",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Target HUD",
+  "description": "Плашка с именем и HP цели, по которой бьёшь.",
+  "category": "Combat",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Custom Fog",
+  "description": "Свой туман: цвет, плотность, дистанция, пресеты (закатный под тему).",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Ghost Toys",
+  "description": "Полупрозрачно-белый стиль моделей предметов и скинов.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "China Hat",
+  "description": "Конусная шляпа над головой персонажа, цвет из темы.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Freelook",
+  "description": "Свободный поворот камеры без поворота тела. Проверь правила сервера.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Fullbright",
+  "description": "Полная яркость в темноте через гамму. Часть серверов запрещает.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Orbits",
+  "description": "Орбиты частиц вокруг игрока: цвет из темы, радиус, скорость.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Motion Blur",
+  "description": "Лёгкое размытие в движении (постэффект).",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Item Highlighter",
+  "description": "Свечение/обводка предмета под курсором (как в Fly Visuals).",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Color Correction",
+  "description": "Коррекция насыщенности/контраста через шейдер.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Animations",
+  "description": "Анимации интерфейса: скорость, плавность тогглов.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Aspect Ratio",
+  "description": "Принудительное соотношение сторон.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "HUD Optimizer",
+  "description": "Отключает тяжёлые ванильные HUD-эффекты для FPS.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Better Sky",
+  "description": "Свои звёзды/закат (визуальный слой).",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Custom Crosshair",
+  "description": "Кастомный прицел: форма, цвет, анимация.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Zoom",
+  "description": "Плавный зум по клавише.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Clear Water",
+  "description": "Прозрачная вода без тумана.",
+  "category": "Visuals",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Auto Sprint",
+  "description": "Автоматический спринт при движении.",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Auto GG",
+  "description": "Пишет GG после конца игры.",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Health Alert",
+  "description": "Предупреждение при низком HP (звук/текст).",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Waypoints",
+  "description": "Точки на экране с дистанцией.",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "HUD Editor",
+  "description": "Режим перетаскивания HUD-элементов.",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Config Backup",
+  "description": "Автобэкап конфига по расписанию.",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Chat Filter",
+  "description": "Фильтр мусорных сообщений в чате.",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Quick Chat",
+  "description": "Быстрые фразы по биндам.",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Screenshot Tool",
+  "description": "Скриншот с авто-сохранением в папку kaze.",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Friend List",
+  "description": "Список друзей: подсветка ники в чате/таб-листе.",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Server Info",
+  "description": "Вывод информации о сервере (motd, версия).",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Auto Reconnect",
+  "description": "Автопереподключение при кике с рестартом.",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Debug Overlay",
+  "description": "Собственный мини-дебаг (по бинду, дешевле F3).",
+  "category": "Utility",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Safe Walk",
+  "description": "Не падаешь с краёв, идя задом.",
+  "category": "Movement",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Sprint Reset",
+  "description": "Визуальный индикатор сброса спринта.",
+  "category": "Movement",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "No Jump Delay",
+  "description": "Убирает паузу между прыжками (проверь правила сервера).",
+  "category": "Movement",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Auto Jump",
+  "description": "Автопрыжки у препятствий.",
+  "category": "Movement",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Smooth Camera",
+  "description": "Более плавная камера (только у себя).",
+  "category": "Movement",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Better Sneak",
+  "description": "Комфортный шифт (не съезжать с блока).",
+  "category": "Movement",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Sprint Indicator",
+  "description": "Иконка состояния спринта на HUD.",
+  "category": "Movement",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Double Jump FX",
+  "description": "Визуальный эффект двойного прыжка (косметика, без advantage).",
+  "category": "Movement",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "FPS Boost",
+  "description": "Комплекс оптимизаций рендера: меньше частиц/анимаций, быстрый рендер сущностей.",
+  "category": "Other",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "RAM Cleaner",
+  "description": "Освобождает память по бинду/расписанию.",
+  "category": "Other",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Particle Reducer",
+  "description": "Сокращает ванильные частицы — прямой буст FPS.",
+  "category": "Other",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Weather Remover",
+  "description": "Отключает дождь/снег визуально у себя.",
+  "category": "Other",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Custom Sun/Moon",
+  "description": "Свои текстуры солнца и луны.",
+  "category": "Other",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Capes Override",
+  "description": "Замена плащей на свои (клиентски).",
+  "category": "Other",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Sound Controller",
+  "description": "Громкость отдельных звуков.",
+  "category": "Other",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Animation Speed",
+  "description": "Ускорение/замедление ванильных анимаций.",
+  "category": "Other",
+  "enabled": false,
+  "bind": ""
+ },
+ {
+  "name": "Debug Info",
+  "description": "Расширенная строка отладки в углу.",
+  "category": "Other",
+  "enabled": false,
+  "bind": ""
+ }
+]

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "kaze",
+  "version": "${version}",
+  "name": "Kaze Client",
+  "description": "Kaze Client: 73 modules, 34 cosmetics, kill effects, Phaze-style GUI. Sakura edition.",
+  "authors": [
+    "Klyzz1x"
+  ],
+  "license": "MIT",
+  "icon": "assets/kaze/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.klyzz1x.kaze.KazeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
